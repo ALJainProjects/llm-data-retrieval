@@ -1,0 +1,54 @@
+{
+  "extraction": {
+    "drug_name": "Theophylline",
+    "dili_likelihood_score": "E",
+    "injury_pattern": null,
+    "fraction_patients_with_enzyme_elevation": 0.01,
+    "fraction_patients_with_dili": null,
+    "risk_factors": [
+      {
+        "factor": "High doses",
+        "supporting_quote": "Liver injury may occur as a part of generalized toxicity from high doses of theophylline probably as a result of hepatic complications of hypotension or anoxia from seizures or cardiac arrhythmias caused by the drug"
+      }
+    ],
+    "safe_dose": {
+      "value": 300.0,
+      "unit": "mg",
+      "frequency": "three to four times daily"
+    },
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": null,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 0.95,
+    "injury_pattern": null,
+    "fraction_patients_with_enzyme_elevation": 0.85,
+    "fraction_patients_with_dili": null,
+    "risk_factors": 0.8,
+    "safe_dose": 0.9,
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": null,
+    "regulatory_status": 0.95
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Theophylline.xml",
+  "latency_seconds": 6.2274768352508545,
+  "input_tokens": 4402,
+  "output_tokens": 475,
+  "extracted_at": "2026-01-11T18:08:53.106315",
+  "errors": [],
+  "warnings": []
+}

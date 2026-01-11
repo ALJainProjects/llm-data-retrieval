@@ -1,0 +1,55 @@
+{
+  "extraction": {
+    "drug_name": "Fenofibrate",
+    "dili_likelihood_score": "B",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.2,
+    "fraction_patients_with_dili": null,
+    "risk_factors": [
+      {
+        "factor": "Continuation of therapy despite evidence of liver injury",
+        "supporting_quote": "Several instances of chronic liver injury and fibrosis have been reported with fenofibrate use, typically in patients who were continued on therapy despite evidence of liver injury"
+      }
+    ],
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 2.0,
+      "max_value": null,
+      "typical_value": null,
+      "unit": "weeks"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": null,
+    "risk_factors": 0.8,
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": 0.8,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.9,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Fenofibrate.xml",
+  "latency_seconds": 6.471804141998291,
+  "input_tokens": 11270,
+  "output_tokens": 474,
+  "extracted_at": "2026-01-11T18:07:57.959965",
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,59 @@
+{
+  "extraction": {
+    "drug_name": "Ketoconazole",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.12,
+    "fraction_patients_with_dili": 6.7e-05,
+    "risk_factors": [
+      {
+        "factor": "Female sex",
+        "supporting_quote": "84% women"
+      },
+      {
+        "factor": "Age over 40",
+        "supporting_quote": "more common among women and in persons over 40 years of age"
+      }
+    ],
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 6.0,
+      "typical_value": null,
+      "unit": "months"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "withdrawn"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.8,
+    "fraction_patients_with_dili": 0.8,
+    "risk_factors": 0.7,
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": 0.9,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Ketoconazole.xml",
+  "latency_seconds": 6.584354877471924,
+  "input_tokens": 16170,
+  "output_tokens": 478,
+  "extracted_at": "2026-01-11T18:08:11.870689",
+  "errors": [],
+  "warnings": []
+}

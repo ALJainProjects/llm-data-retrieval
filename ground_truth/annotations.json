@@ -1,0 +1,126 @@
+{
+  "Acetaminophen": {
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.39,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved",
+    "risk_factors": [
+      {"factor": "fasting", "supporting_quote": "Factors that decrease the availability of glutathione (fasting, malnutrition, alcoholism) can predispose to acetaminophen toxicity"},
+      {"factor": "chronic alcohol use", "supporting_quote": "Factors that increase the metabolism of acetaminophen through the P450 system (certain drugs, chronic alcohol use)"},
+      {"factor": "malnutrition", "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition"},
+      {"factor": "preexisting chronic liver disease", "supporting_quote": "or have preexisting chronic liver disease"}
+    ],
+    "onset_time": {
+      "min_value": 1,
+      "max_value": 3,
+      "typical_value": 2,
+      "unit": "days"
+    },
+    "toxic_dose": {
+      "value": 7.5,
+      "unit": "g",
+      "frequency": "single dose"
+    }
+  },
+  "Amiodarone": {
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.30,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved",
+    "risk_factors": [
+      {"factor": "chronic alcoholism", "supporting_quote": "history of moderate social alcohol intake and obesity"},
+      {"factor": "obesity", "supporting_quote": "history of moderate social alcohol intake and obesity"},
+      {"factor": "higher doses", "supporting_quote": "The liver injury occurs more frequently with higher doses and prolonged therapy"},
+      {"factor": "prolonged therapy", "supporting_quote": "The liver injury occurs more frequently with higher doses and prolonged therapy"}
+    ]
+  },
+  "Warfarin": {
+    "dili_likelihood_score": "C",
+    "injury_pattern": "cholestatic",
+    "is_immune_mediated": true,
+    "regulatory_status": "approved",
+    "onset_time": {
+      "min_value": 3,
+      "max_value": 8,
+      "unit": "weeks"
+    }
+  },
+  "Methotrexate": {
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved",
+    "risk_factors": [
+      {"factor": "alcohol use", "supporting_quote": null},
+      {"factor": "obesity", "supporting_quote": null},
+      {"factor": "diabetes", "supporting_quote": null},
+      {"factor": "cumulative dose", "supporting_quote": null}
+    ]
+  },
+  "Naproxen": {
+    "dili_likelihood_score": "B",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "Nifedipine": {
+    "dili_likelihood_score": "B",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "Ketoconazole": {
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "Nitrofurantoin": {
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "Clozapine": {
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "Meloxicam": {
+    "dili_likelihood_score": "C",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "Clomipramine": {
+    "dili_likelihood_score": "D",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "Dabigatran": {
+    "dili_likelihood_score": "D",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "Benztropine": {
+    "dili_likelihood_score": "E",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "Minoxidil": {
+    "dili_likelihood_score": "E",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "Metformin": {
+    "dili_likelihood_score": "B",
+    "injury_pattern": "hepatocellular",
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  }
+}

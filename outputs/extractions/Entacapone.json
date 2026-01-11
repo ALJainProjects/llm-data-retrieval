@@ -1,0 +1,59 @@
+{
+  "extraction": {
+    "drug_name": "Entacapone",
+    "dili_likelihood_score": "D",
+    "injury_pattern": "cholestatic",
+    "fraction_patients_with_enzyme_elevation": 0.005,
+    "fraction_patients_with_dili": null,
+    "risk_factors": [
+      {
+        "factor": "UDP-glucuronosyl transferase polymorphisms",
+        "supporting_quote": "Polymorphisms of this enzyme have been linked to liver enzyme elevations during therapy"
+      }
+    ],
+    "safe_dose": {
+      "value": 200.0,
+      "unit": "mg",
+      "frequency": "with each dose of levodopa/carbidopa"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 2.0,
+      "max_value": 6.0,
+      "typical_value": null,
+      "unit": "weeks"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 0.95,
+    "injury_pattern": 0.85,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": null,
+    "risk_factors": 0.8,
+    "safe_dose": 0.9,
+    "toxic_dose": null,
+    "onset_time": 0.9,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 0.95
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Entacapone.xml",
+  "latency_seconds": 6.571998119354248,
+  "input_tokens": 10584,
+  "output_tokens": 507,
+  "extracted_at": "2026-01-11T18:07:55.808226",
+  "errors": [],
+  "warnings": []
+}

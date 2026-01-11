@@ -1,0 +1,67 @@
+{
+  "extraction": {
+    "drug_name": "Atorvastatin",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "mixed",
+    "fraction_patients_with_enzyme_elevation": 0.025,
+    "fraction_patients_with_dili": 0.0001,
+    "risk_factors": [
+      {
+        "factor": "higher doses",
+        "supporting_quote": "These elevations were more common with higher doses of atorvastatin, being 2.3% with 80 mg daily"
+      },
+      {
+        "factor": "dose escalation",
+        "supporting_quote": "most cases arise within 6 months of starting atorvastatin or several months after a dose escalation"
+      },
+      {
+        "factor": "drug interactions",
+        "supporting_quote": "Strong inhibitors of CYP 3A4 such as clarithromycin, ritonavir (and other HIV protease inhibitors), itraconazole, verapamil and grapefruit juice (high consumption) can increase atorvastatin levels"
+      }
+    ],
+    "safe_dose": {
+      "value": 20.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 24.0,
+      "typical_value": 6.0,
+      "unit": "months"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.8,
+    "fraction_patients_with_dili": 0.9,
+    "risk_factors": 0.9,
+    "safe_dose": 0.7,
+    "toxic_dose": 0.0,
+    "onset_time": 0.8,
+    "peak_alt": 0.0,
+    "peak_alp": 0.0,
+    "r_ratio": 0.0,
+    "bilirubin_peak": 0.0,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Atorvastatin.xml",
+  "latency_seconds": 9.050294876098633,
+  "input_tokens": 16788,
+  "output_tokens": 620,
+  "extracted_at": "2026-01-11T18:07:31.487754",
+  "errors": [],
+  "warnings": []
+}

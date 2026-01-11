@@ -1,0 +1,52 @@
+{
+  "extraction": {
+    "drug_name": "Clozapine",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "mixed",
+    "fraction_patients_with_enzyme_elevation": 0.67,
+    "fraction_patients_with_dili": 0.0005,
+    "risk_factors": [
+      {
+        "factor": "delay in stopping clozapine after onset of liver injury",
+        "supporting_quote": "Severe instances of acute liver injury with progressive hepatic failure and death or need for emergency transplantation have been described usually occurring after a delay in stopping clozapine after onset of evidence of liver injury"
+      }
+    ],
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": 0.8,
+    "risk_factors": 0.8,
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": 0.7,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Clozapine.xml",
+  "latency_seconds": 7.270738840103149,
+  "input_tokens": 14654,
+  "output_tokens": 489,
+  "extracted_at": "2026-01-11T18:07:44.132321",
+  "errors": [],
+  "warnings": [
+    "Invalid onset_time: 1 validation error for OnsetTime\n  Value error, At least one of min_value, max_value, or typical_value must be provided [type=value_error, input_value={'min_value': None, 'max_...: None, 'unit': 'weeks'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error"
+  ]
+}

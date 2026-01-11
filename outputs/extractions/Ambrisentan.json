@@ -1,0 +1,49 @@
+{
+  "extraction": {
+    "drug_name": "Ambrisentan",
+    "dili_likelihood_score": "E",
+    "injury_pattern": "unclear",
+    "fraction_patients_with_enzyme_elevation": 0.015,
+    "fraction_patients_with_dili": null,
+    "risk_factors": null,
+    "safe_dose": {
+      "value": 5.0,
+      "unit": "mg",
+      "frequency": "once daily"
+    },
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": 3.0,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 0.95,
+    "injury_pattern": 0.3,
+    "fraction_patients_with_enzyme_elevation": 0.8,
+    "fraction_patients_with_dili": null,
+    "risk_factors": null,
+    "safe_dose": 0.9,
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": 0.85,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.7,
+    "regulatory_status": 0.95
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Ambrisentan.xml",
+  "latency_seconds": 4.979635000228882,
+  "input_tokens": 6458,
+  "output_tokens": 395,
+  "extracted_at": "2026-01-11T18:07:27.411270",
+  "errors": [],
+  "warnings": []
+}

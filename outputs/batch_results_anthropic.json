@@ -1,0 +1,4775 @@
+{
+  "results": [
+    {
+      "extraction": {
+        "drug_name": "Metformin",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.95,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Metformin.xml",
+      "latency_seconds": 4.9188337326049805,
+      "input_tokens": 8051,
+      "output_tokens": 410,
+      "extracted_at": "2026-01-11T18:06:57.634470",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Amiodarone",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.325,
+        "fraction_patients_with_dili": 0.01,
+        "risk_factors": [
+          {
+            "factor": "higher doses",
+            "supporting_quote": "The liver injury occurs more frequently with higher doses and prolonged therapy"
+          },
+          {
+            "factor": "prolonged therapy",
+            "supporting_quote": "The liver injury occurs more frequently with higher doses and prolonged therapy"
+          },
+          {
+            "factor": "total cumulative dosage",
+            "supporting_quote": "total cumulative dosage may be important as amiodarone can accumulate and can persist in liver tissue"
+          },
+          {
+            "factor": "elderly or frail patients (IV)",
+            "supporting_quote": "particularly if given in high doses to elderly or frail patients"
+          },
+          {
+            "factor": "high IV doses",
+            "supporting_quote": "particularly if given in high doses to elderly or frail patients"
+          }
+        ],
+        "safe_dose": {
+          "value": 200.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": null,
+          "typical_value": null,
+          "unit": "days"
+        },
+        "peak_alt": 100.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.7,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.0,
+        "onset_time": 0.7,
+        "peak_alt": 0.8,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Amiodarone.xml",
+      "latency_seconds": 8.590569972991943,
+      "input_tokens": 16535,
+      "output_tokens": 618,
+      "extracted_at": "2026-01-11T18:07:01.305940",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Acetaminophen",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.39,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "fasting",
+            "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+          },
+          {
+            "factor": "alcoholism",
+            "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+          },
+          {
+            "factor": "malnutrition",
+            "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+          },
+          {
+            "factor": "chronic liver disease",
+            "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+          },
+          {
+            "factor": "critical illness",
+            "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+          }
+        ],
+        "safe_dose": {
+          "value": 3.0,
+          "unit": "grams",
+          "frequency": "daily"
+        },
+        "toxic_dose": {
+          "value": 7.5,
+          "unit": "grams",
+          "frequency": "single dose"
+        },
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 3.0,
+          "typical_value": 2.0,
+          "unit": "days"
+        },
+        "peak_alt": 47.6,
+        "peak_alp": null,
+        "r_ratio": 100.0,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.85,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.85,
+        "onset_time": 0.85,
+        "peak_alt": 0.8,
+        "peak_alp": null,
+        "r_ratio": 0.8,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Acetaminophen.xml",
+      "latency_seconds": 9.25862193107605,
+      "input_tokens": 15694,
+      "output_tokens": 735,
+      "extracted_at": "2026-01-11T18:07:01.973310",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Naproxen",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.04,
+        "fraction_patients_with_dili": 1.5e-05,
+        "risk_factors": [
+          {
+            "factor": "prolonged courses",
+            "supporting_quote": "Serum aminotransferase levels can be elevated in as many as 4% of patients receiving prolonged courses of naproxen"
+          },
+          {
+            "factor": "high doses",
+            "supporting_quote": "particularly with high doses"
+          }
+        ],
+        "safe_dose": {
+          "value": 250.0,
+          "unit": "mg",
+          "frequency": "twice daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 12.0,
+          "typical_value": 3.5,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.85,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.85,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Naproxen.xml",
+      "latency_seconds": 7.479326963424683,
+      "input_tokens": 10165,
+      "output_tokens": 528,
+      "extracted_at": "2026-01-11T18:07:05.114990",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Warfarin",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "reexposure",
+            "supporting_quote": "Recurrence upon reexposure has been described and can be more severe and result in death"
+          }
+        ],
+        "safe_dose": {
+          "value": 2.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 3.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Warfarin.xml",
+      "latency_seconds": 6.373399257659912,
+      "input_tokens": 11455,
+      "output_tokens": 474,
+      "extracted_at": "2026-01-11T18:07:07.680479",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Ambrisentan",
+        "dili_likelihood_score": "E",
+        "injury_pattern": "unclear",
+        "fraction_patients_with_enzyme_elevation": 0.015,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 5.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.3,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": 0.85,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.7,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Ambrisentan.xml",
+      "latency_seconds": 4.979635000228882,
+      "input_tokens": 6458,
+      "output_tokens": 395,
+      "extracted_at": "2026-01-11T18:07:27.411270",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Amoxicillin",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "hypersensitivity/allergy",
+            "supporting_quote": "The cause of the liver injury associated with amoxicillin use is probably hypersensitivity or allergy"
+          }
+        ],
+        "safe_dose": {
+          "value": 250.0,
+          "unit": "mg",
+          "frequency": "every 8 hours"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": null,
+          "max_value": 14.0,
+          "typical_value": null,
+          "unit": "days"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.85,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Amoxicillin.xml",
+      "latency_seconds": 6.04383111000061,
+      "input_tokens": 10164,
+      "output_tokens": 479,
+      "extracted_at": "2026-01-11T18:07:28.479729",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Amodiaquine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": 6.7e-05,
+        "risk_factors": [
+          {
+            "factor": "Prophylactic use",
+            "supporting_quote": "Because of the risks of agranulocytosis and liver injury, amodiaquine is no longer recommended for use as prophylaxis against malaria"
+          }
+        ],
+        "safe_dose": {
+          "value": 10.0,
+          "unit": "mg/kg",
+          "frequency": "once daily for 3 days"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 4.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.8,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.7,
+        "regulatory_status": 0.7
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Amodiaquine.xml",
+      "latency_seconds": 6.554135084152222,
+      "input_tokens": 9461,
+      "output_tokens": 520,
+      "extracted_at": "2026-01-11T18:07:28.988825",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Amitriptyline",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.11,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "HLA haplotype A11",
+            "supporting_quote": "it has been associated with a specific HLA haplotype (A11)"
+          }
+        ],
+        "safe_dose": {
+          "value": 75.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 14.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": 0.7,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.8,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Amitriptyline.xml",
+      "latency_seconds": 7.17296576499939,
+      "input_tokens": 8567,
+      "output_tokens": 479,
+      "extracted_at": "2026-01-11T18:07:29.604954",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Atorvastatin",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.025,
+        "fraction_patients_with_dili": 0.0001,
+        "risk_factors": [
+          {
+            "factor": "higher doses",
+            "supporting_quote": "These elevations were more common with higher doses of atorvastatin, being 2.3% with 80 mg daily"
+          },
+          {
+            "factor": "dose escalation",
+            "supporting_quote": "most cases arise within 6 months of starting atorvastatin or several months after a dose escalation"
+          },
+          {
+            "factor": "drug interactions",
+            "supporting_quote": "Strong inhibitors of CYP 3A4 such as clarithromycin, ritonavir (and other HIV protease inhibitors), itraconazole, verapamil and grapefruit juice (high consumption) can increase atorvastatin levels"
+          }
+        ],
+        "safe_dose": {
+          "value": 20.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 24.0,
+          "typical_value": 6.0,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.9,
+        "safe_dose": 0.7,
+        "toxic_dose": 0.0,
+        "onset_time": 0.8,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Atorvastatin.xml",
+      "latency_seconds": 9.050294876098633,
+      "input_tokens": 16788,
+      "output_tokens": 620,
+      "extracted_at": "2026-01-11T18:07:31.487754",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Benztropine",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 10.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Benztropine.xml",
+      "latency_seconds": 4.3859498500823975,
+      "input_tokens": 3458,
+      "output_tokens": 375,
+      "extracted_at": "2026-01-11T18:07:33.376266",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Benzbromarone",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.001,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Benzbromarone.xml",
+      "latency_seconds": 4.975547790527344,
+      "input_tokens": 4702,
+      "output_tokens": 414,
+      "extracted_at": "2026-01-11T18:07:33.456864",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Buspirone",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 15.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Buspirone.xml",
+      "latency_seconds": 4.207283973693848,
+      "input_tokens": 4237,
+      "output_tokens": 384,
+      "extracted_at": "2026-01-11T18:07:35.698983",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Bosentan",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.076,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "CYP2C9*2 polymorphism",
+            "supporting_quote": "elevations in serum ALT levels and liver injury were found to be associated with CYP2C9*2 polymorphism"
+          }
+        ],
+        "safe_dose": {
+          "value": 62.5,
+          "unit": "mg",
+          "frequency": "twice daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Bosentan.xml",
+      "latency_seconds": 6.557409048080444,
+      "input_tokens": 10600,
+      "output_tokens": 495,
+      "extracted_at": "2026-01-11T18:07:36.163961",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Azathioprine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 0.001,
+        "risk_factors": [
+          {
+            "factor": "High doses during first 12 weeks",
+            "supporting_quote": "Mild serum aminotransferase elevations can occur during azathioprine therapy, particularly with high doses during the first 12 weeks of therapy"
+          },
+          {
+            "factor": "Higher levels of methyl-mercaptopurine",
+            "supporting_quote": "ALT elevations as well as myelotoxicity have been linked to higher levels of methyl-mercaptopurine, a product of one of the metabolic pathways of azathioprine metabolism"
+          },
+          {
+            "factor": "Long-term therapy",
+            "supporting_quote": "long term therapy has been linked to the development of portal hypertension and nodular regenerative hyperplasia"
+          }
+        ],
+        "safe_dose": {
+          "value": 1.0,
+          "unit": "mg/kg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 12.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Azathioprine.xml",
+      "latency_seconds": 8.867351055145264,
+      "input_tokens": 16063,
+      "output_tokens": 641,
+      "extracted_at": "2026-01-11T18:07:36.280461",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Cardizepam",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Cardizepam.xml",
+      "latency_seconds": 3.3983540534973145,
+      "input_tokens": 1095,
+      "output_tokens": 347,
+      "extracted_at": "2026-01-11T18:07:36.857278",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Clomipramine",
+        "dili_likelihood_score": "D",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.02,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 4.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Clomipramine.xml",
+      "latency_seconds": 5.267563104629517,
+      "input_tokens": 7225,
+      "output_tokens": 411,
+      "extracted_at": "2026-01-11T18:07:41.552986",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Carbamazepine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.22,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "HLA-B*1502 in Southeast Asian populations",
+            "supporting_quote": "Carbamzapine associated severe cutaneous adverse events (Stevens Johnson syndrome and toxic epidermal necrosis) have been linked to HLA-B*1502 in Southeast Asian populations"
+          },
+          {
+            "factor": "HLA-A*3101 in European, Korean and Japanese populations",
+            "supporting_quote": "In European, Korean and Japanese populations this association is not found, but in whom there is a less stong association with HLA-A*3101 and carbamazepine induced hypersensitivity reactions"
+          },
+          {
+            "factor": "African American ethnicity",
+            "supporting_quote": "higher risk in African Americans and affected siblings"
+          },
+          {
+            "factor": "Family history",
+            "supporting_quote": "higher risk in African Americans and affected siblings"
+          }
+        ],
+        "safe_dose": {
+          "value": 1200.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": 5.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.8,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Carbamazepine.xml",
+      "latency_seconds": 9.912842035293579,
+      "input_tokens": 17473,
+      "output_tokens": 634,
+      "extracted_at": "2026-01-11T18:07:43.294229",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Celecoxib",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.011,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "History of sulfonamide hypersensitivity",
+            "supporting_quote": "Indeed, in several instances, patients with celecoxib hepatotoxicity have a past history of sulfonamide hypersensitivity"
+          },
+          {
+            "factor": "Previous exposure to celecoxib",
+            "supporting_quote": "Furthermore, celecoxib liver injury may occur in patients who have been treated with the drug without incident in the past, and reexposure after celecoxib liver injury usually results in reoccurrence with shortening of the latency period"
+          }
+        ],
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "twice daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.3,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Celecoxib.xml",
+      "latency_seconds": 8.121994972229004,
+      "input_tokens": 9207,
+      "output_tokens": 587,
+      "extracted_at": "2026-01-11T18:07:43.824260",
+      "errors": [],
+      "warnings": [
+        "Invalid onset_time: 1 validation error for OnsetTime\n  Value error, At least one of min_value, max_value, or typical_value must be provided [type=value_error, input_value={'min_value': None, 'max_...': None, 'unit': 'days'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error"
+      ]
+    },
+    {
+      "extraction": {
+        "drug_name": "Chlorpromazine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": 0.4,
+        "fraction_patients_with_dili": 0.002,
+        "risk_factors": [
+          {
+            "factor": "long term therapy",
+            "supporting_quote": "Liver test abnormalities have been reported to occur in up to 40% of patients on long term therapy with chlorpromazine"
+          },
+          {
+            "factor": "age",
+            "supporting_quote": "risk factors were first prescription and age [12-fold increased risk for >70 vs <50 years]"
+          }
+        ],
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 5.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": 3.0,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.8,
+        "safe_dose": 0.7,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": 0.7,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Chlorpromazine.xml",
+      "latency_seconds": 7.761355638504028,
+      "input_tokens": 12871,
+      "output_tokens": 532,
+      "extracted_at": "2026-01-11T18:07:43.929043",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Clozapine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.67,
+        "fraction_patients_with_dili": 0.0005,
+        "risk_factors": [
+          {
+            "factor": "delay in stopping clozapine after onset of liver injury",
+            "supporting_quote": "Severe instances of acute liver injury with progressive hepatic failure and death or need for emergency transplantation have been described usually occurring after a delay in stopping clozapine after onset of evidence of liver injury"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.8,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.7,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Clozapine.xml",
+      "latency_seconds": 7.270738840103149,
+      "input_tokens": 14654,
+      "output_tokens": 489,
+      "extracted_at": "2026-01-11T18:07:44.132321",
+      "errors": [],
+      "warnings": [
+        "Invalid onset_time: 1 validation error for OnsetTime\n  Value error, At least one of min_value, max_value, or typical_value must be provided [type=value_error, input_value={'min_value': None, 'max_...: None, 'unit': 'weeks'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error"
+      ]
+    },
+    {
+      "extraction": {
+        "drug_name": "Dermacillin",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Dermacillin.xml",
+      "latency_seconds": 3.3180830478668213,
+      "input_tokens": 1095,
+      "output_tokens": 347,
+      "extracted_at": "2026-01-11T18:07:47.143733",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Cyclophosphamide",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.43,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "higher doses",
+            "supporting_quote": "Enzyme elevations are more common with higher doses and with intravenous therapy"
+          },
+          {
+            "factor": "intravenous therapy",
+            "supporting_quote": "Enzyme elevations are more common with higher doses and with intravenous therapy"
+          },
+          {
+            "factor": "high dose myeloablative therapy",
+            "supporting_quote": "High doses of cyclophosphamide given as chemotherapy of cancer or as myeloablative therapy in combination of total body irradiation or busulfan in preparation for hematopoietic cell transplantation can induce sinusoidal obstruction syndrome"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Cyclophosphamide.xml",
+      "latency_seconds": 7.6788811683654785,
+      "input_tokens": 11081,
+      "output_tokens": 568,
+      "extracted_at": "2026-01-11T18:07:49.234165",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Dabigatran",
+        "dili_likelihood_score": "D",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.025,
+        "fraction_patients_with_dili": 0.0005,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 75.0,
+          "unit": "mg",
+          "frequency": "twice daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": null,
+          "max_value": 4.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.85,
+        "risk_factors": 0.9,
+        "safe_dose": 0.95,
+        "toxic_dose": 0.9,
+        "onset_time": 0.7,
+        "peak_alt": 0.9,
+        "peak_alp": 0.8,
+        "r_ratio": 0.8,
+        "bilirubin_peak": 0.8,
+        "is_immune_mediated": 0.7,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Dabigatran.xml",
+      "latency_seconds": 6.293635845184326,
+      "input_tokens": 7963,
+      "output_tokens": 468,
+      "extracted_at": "2026-01-11T18:07:49.590118",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Desipramine",
+        "dili_likelihood_score": "D",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.16,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "hypersensitivity reaction",
+            "supporting_quote": "Many cases of acute liver injury have had features suggestive of a hypersensitivity reaction"
+          }
+        ],
+        "safe_dose": {
+          "value": 200.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Desipramine.xml",
+      "latency_seconds": 6.284639835357666,
+      "input_tokens": 7536,
+      "output_tokens": 475,
+      "extracted_at": "2026-01-11T18:07:50.215326",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Endocrinex",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Endocrinex.xml",
+      "latency_seconds": 3.4172122478485107,
+      "input_tokens": 1095,
+      "output_tokens": 347,
+      "extracted_at": "2026-01-11T18:07:50.562891",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Diclofenac",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.15,
+        "fraction_patients_with_dili": 5e-05,
+        "risk_factors": [
+          {
+            "factor": "female gender",
+            "supporting_quote": "There seems to be greater susceptibility for diclofenac liver injury among women than men"
+          },
+          {
+            "factor": "chronic use",
+            "supporting_quote": "Elevated serum aminotransferase levels have been reported in up to 15% of patients taking oral diclofenac chronically"
+          }
+        ],
+        "safe_dose": {
+          "value": 50.0,
+          "unit": "mg",
+          "frequency": "three times daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 52.0,
+          "typical_value": 16.0,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.8,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Diclofenac.xml",
+      "latency_seconds": 7.351396799087524,
+      "input_tokens": 17205,
+      "output_tokens": 545,
+      "extracted_at": "2026-01-11T18:07:51.485846",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Felbamate",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 5e-05,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Felbamate.xml",
+      "latency_seconds": 4.866466760635376,
+      "input_tokens": 4804,
+      "output_tokens": 414,
+      "extracted_at": "2026-01-11T18:07:54.459019",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Entacapone",
+        "dili_likelihood_score": "D",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": 0.005,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "UDP-glucuronosyl transferase polymorphisms",
+            "supporting_quote": "Polymorphisms of this enzyme have been linked to liver enzyme elevations during therapy"
+          }
+        ],
+        "safe_dose": {
+          "value": 200.0,
+          "unit": "mg",
+          "frequency": "with each dose of levodopa/carbidopa"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.85,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Entacapone.xml",
+      "latency_seconds": 6.571998119354248,
+      "input_tokens": 10584,
+      "output_tokens": 507,
+      "extracted_at": "2026-01-11T18:07:55.808226",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Felodipine",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": 0.05,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "Drug-drug interactions via CYP3A4",
+            "supporting_quote": "Because felodipine can interact with other agents that are metabolized by the hepatic microsomal enzyme system, it may affect the risk of hepatotoxicity with other agents."
+          }
+        ],
+        "safe_dose": {
+          "value": 2.5,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.0,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": 0.0,
+        "risk_factors": 0.7,
+        "safe_dose": 0.9,
+        "toxic_dose": 0.0,
+        "onset_time": 0.0,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.0,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Felodipine.xml",
+      "latency_seconds": 6.34027099609375,
+      "input_tokens": 4962,
+      "output_tokens": 496,
+      "extracted_at": "2026-01-11T18:07:56.557661",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Felodipinee",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": 0.05,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "Drug-drug interactions via CYP3A4",
+            "supporting_quote": "Because felodipine can interact with other agents that are metabolized by the hepatic microsomal enzyme system, it may affect the risk of hepatotoxicity with other agents."
+          }
+        ],
+        "safe_dose": {
+          "value": 2.5,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.0,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.0,
+        "risk_factors": 0.8,
+        "safe_dose": 0.9,
+        "toxic_dose": 0.0,
+        "onset_time": 0.0,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.0,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Felodipinee.xml",
+      "latency_seconds": 6.228270769119263,
+      "input_tokens": 4964,
+      "output_tokens": 496,
+      "extracted_at": "2026-01-11T18:07:56.793669",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Fenofibrate",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.2,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "Continuation of therapy despite evidence of liver injury",
+            "supporting_quote": "Several instances of chronic liver injury and fibrosis have been reported with fenofibrate use, typically in patients who were continued on therapy despite evidence of liver injury"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": null,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.8,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Fenofibrate.xml",
+      "latency_seconds": 6.471804141998291,
+      "input_tokens": 11270,
+      "output_tokens": 474,
+      "extracted_at": "2026-01-11T18:07:57.959965",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Flavoxate",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "three or four times daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Flavoxate.xml",
+      "latency_seconds": 3.9813239574432373,
+      "input_tokens": 2100,
+      "output_tokens": 384,
+      "extracted_at": "2026-01-11T18:07:58.442900",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Gastrozine",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Gastrozine.xml",
+      "latency_seconds": 3.3501951694488525,
+      "input_tokens": 1093,
+      "output_tokens": 346,
+      "extracted_at": "2026-01-11T18:08:00.150163",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Fluoxetine",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 20.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 12.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Fluoxetine.xml",
+      "latency_seconds": 5.245594263076782,
+      "input_tokens": 8289,
+      "output_tokens": 444,
+      "extracted_at": "2026-01-11T18:08:01.056201",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Hematolix",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Hematolix.xml",
+      "latency_seconds": 3.66218900680542,
+      "input_tokens": 1093,
+      "output_tokens": 346,
+      "extracted_at": "2026-01-11T18:08:01.625440",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Hepatrofin",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Hepatrofin.xml",
+      "latency_seconds": 3.506448745727539,
+      "input_tokens": 1093,
+      "output_tokens": 346,
+      "extracted_at": "2026-01-11T18:08:01.952749",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Immunexor",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Immunexor.xml",
+      "latency_seconds": 3.635241985321045,
+      "input_tokens": 1093,
+      "output_tokens": 346,
+      "extracted_at": "2026-01-11T18:08:05.263893",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Flutamide",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.62,
+        "fraction_patients_with_dili": 0.005,
+        "risk_factors": [
+          {
+            "factor": "dose",
+            "supporting_quote": "The injury may be partially dose related as long term use of lower doses of flutamide (62.5 and 125 mg/day) has not been associated with high rates of ALT elevations or clinically apparent liver injury"
+          },
+          {
+            "factor": "age",
+            "supporting_quote": "The mortality rate of flutamide hepatotoxicity is considerable, particularly in cases with a hepatocellular pattern of injury and in elderly men"
+          }
+        ],
+        "safe_dose": {
+          "value": 125.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": {
+          "value": 250.0,
+          "unit": "mg",
+          "frequency": "two to three times daily"
+        },
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 10.0,
+          "typical_value": 3.0,
+          "unit": "months"
+        },
+        "peak_alt": 5.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.8,
+        "onset_time": 0.9,
+        "peak_alt": 0.8,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Flutamide.xml",
+      "latency_seconds": 8.72281289100647,
+      "input_tokens": 16997,
+      "output_tokens": 594,
+      "extracted_at": "2026-01-11T18:08:05.283788",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Imipramine",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.2,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "long term therapy",
+            "supporting_quote": "Liver test abnormalities have been reported to occur in up to 20% of patients on long term therapy with imipramine"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.85,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Imipramine.xml",
+      "latency_seconds": 5.701199769973755,
+      "input_tokens": 9130,
+      "output_tokens": 461,
+      "extracted_at": "2026-01-11T18:08:06.761352",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Ibuprofen",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.16,
+        "fraction_patients_with_dili": 1.6e-05,
+        "risk_factors": [
+          {
+            "factor": "High dose therapy (2400-3200 mg daily)",
+            "supporting_quote": "higher rates of ALT elevations occur with high, full doses of 2,400 to 3,200 mg daily (up to 16%)"
+          },
+          {
+            "factor": "Chronic hepatitis C",
+            "supporting_quote": "instances of asymptomtic flares of chronic hepatitis C have been reported after initiation of ibuprofen therapy with ALT levels rising to more than 1000 U/L"
+          },
+          {
+            "factor": "Hypersensitivity reactions",
+            "supporting_quote": "Some instances are associated with severe hypersensitivity reactions, such as Stevens Johnson syndrome or toxic epidermal necrolysis"
+          }
+        ],
+        "safe_dose": {
+          "value": 800.0,
+          "unit": "mg",
+          "frequency": "three to four times daily"
+        },
+        "toxic_dose": {
+          "value": 5000.0,
+          "unit": "mg",
+          "frequency": "single dose"
+        },
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 42.0,
+          "typical_value": 21.0,
+          "unit": "days"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.8,
+        "onset_time": 0.8,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Ibuprofen.xml",
+      "latency_seconds": 9.420026779174805,
+      "input_tokens": 16119,
+      "output_tokens": 633,
+      "extracted_at": "2026-01-11T18:08:09.610076",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Indomethacin",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.15,
+        "fraction_patients_with_dili": 1e-05,
+        "risk_factors": [
+          {
+            "factor": "High doses",
+            "supporting_quote": "several fatal cases have been reported (Case 1), particularly after use of high doses in patients with juvenile rheumatoid arthritis or Still disease"
+          },
+          {
+            "factor": "Pre-existing chronic liver disease",
+            "supporting_quote": "Many of the reported cases of severe indomethacin associated hepatotoxicity have occurred in patients with a pre-existing, underlying chronic liver disease"
+          },
+          {
+            "factor": "Juvenile rheumatoid arthritis or Still disease",
+            "supporting_quote": "several fatal cases have been reported (Case 1), particularly after use of high doses in patients with juvenile rheumatoid arthritis or Still disease"
+          }
+        ],
+        "safe_dose": {
+          "value": 200.0,
+          "unit": "mg",
+          "frequency": "daily maximum"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 24.0,
+          "typical_value": 4.0,
+          "unit": "weeks"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.0,
+        "onset_time": 0.8,
+        "peak_alt": 0.7,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Indomethacin.xml",
+      "latency_seconds": 8.706506967544556,
+      "input_tokens": 8587,
+      "output_tokens": 652,
+      "extracted_at": "2026-01-11T18:08:10.662309",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Itraconazole",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": 0.03,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.7,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Itraconazole.xml",
+      "latency_seconds": 6.226799011230469,
+      "input_tokens": 10414,
+      "output_tokens": 443,
+      "extracted_at": "2026-01-11T18:08:11.493855",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Ketoconazole",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.12,
+        "fraction_patients_with_dili": 6.7e-05,
+        "risk_factors": [
+          {
+            "factor": "Female sex",
+            "supporting_quote": "84% women"
+          },
+          {
+            "factor": "Age over 40",
+            "supporting_quote": "more common among women and in persons over 40 years of age"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.7,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Ketoconazole.xml",
+      "latency_seconds": 6.584354877471924,
+      "input_tokens": 16170,
+      "output_tokens": 478,
+      "extracted_at": "2026-01-11T18:08:11.870689",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Lapatinib",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.5,
+        "fraction_patients_with_dili": 0.002,
+        "risk_factors": [
+          {
+            "factor": "HLA-DQA1*02:01 allele",
+            "supporting_quote": "genetic studies suggest that lapatinib hepatotoxicity is linked to specific HLA alleles"
+          },
+          {
+            "factor": "HLA-DRB1*07:01 allele",
+            "supporting_quote": "ALT elevations above 5 times ULN occurred in 7.7% of DRB1*07:01 carriers versus 0.5% of controls"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 3.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": 5.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.9,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.8,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Lapatinib.xml",
+      "latency_seconds": 7.737473011016846,
+      "input_tokens": 8638,
+      "output_tokens": 562,
+      "extracted_at": "2026-01-11T18:08:14.501431",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Lisinopril",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.02,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 48.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.85,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Lisinopril.xml",
+      "latency_seconds": 4.886643886566162,
+      "input_tokens": 3104,
+      "output_tokens": 414,
+      "extracted_at": "2026-01-11T18:08:15.552162",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Levofloxacin",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.035,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "elderly age",
+            "supporting_quote": "Two cases of levofloxacin hepatotoxicity in elderly patients [81 and 87 years old] with type 2 diabetes"
+          },
+          {
+            "factor": "diabetes",
+            "supporting_quote": "Levofloxacin hepatotoxicity. Higher risk in diabetics?"
+          }
+        ],
+        "safe_dose": {
+          "value": 750.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 7.0,
+          "max_value": 21.0,
+          "typical_value": 14.0,
+          "unit": "days"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.7,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Levofloxacin.xml",
+      "latency_seconds": 6.726874828338623,
+      "input_tokens": 10452,
+      "output_tokens": 520,
+      "extracted_at": "2026-01-11T18:08:16.340572",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Meloxicam",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.07,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 7.5,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 5.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Meloxicam.xml",
+      "latency_seconds": 5.604871034622192,
+      "input_tokens": 8855,
+      "output_tokens": 443,
+      "extracted_at": "2026-01-11T18:08:17.101949",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Minoxidil",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 2.5,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.7,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Minoxidil.xml",
+      "latency_seconds": 4.960658073425293,
+      "input_tokens": 4666,
+      "output_tokens": 430,
+      "extracted_at": "2026-01-11T18:08:20.515858",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Methotrexate",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.325,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "excessive alcohol use",
+            "supporting_quote": "Patients who develop fibrosis on long term methotrexate therapy often have other risk factors for fatty liver disease, including excessive alcohol use"
+          },
+          {
+            "factor": "obesity",
+            "supporting_quote": "Patients who develop fibrosis on long term methotrexate therapy often have other risk factors for fatty liver disease, including excessive alcohol use, obesity, diabetes"
+          },
+          {
+            "factor": "diabetes",
+            "supporting_quote": "Patients who develop fibrosis on long term methotrexate therapy often have other risk factors for fatty liver disease, including excessive alcohol use, obesity, diabetes"
+          },
+          {
+            "factor": "high doses and daily dosing",
+            "supporting_quote": "Use of high doses and daily methotrexate dosing is particularly associated with development of hepatic fibrosis and rates of cirrhosis of greater than 20% after 5 to 10 years of treatment"
+          },
+          {
+            "factor": "concurrent hepatotoxic agents",
+            "supporting_quote": "concurrent administration of other potentially hepatotoxic agents"
+          }
+        ],
+        "safe_dose": {
+          "value": 15.0,
+          "unit": "mg",
+          "frequency": "weekly"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 12.0,
+          "max_value": 48.0,
+          "typical_value": null,
+          "unit": "hours"
+        },
+        "peak_alt": 20.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.7,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Methotrexate.xml",
+      "latency_seconds": 9.149185180664062,
+      "input_tokens": 15418,
+      "output_tokens": 685,
+      "extracted_at": "2026-01-11T18:08:21.023484",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Nadolol",
+        "dili_likelihood_score": "E",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 40.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 4.0,
+          "max_value": 24.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.7,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.6,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Nadolol.xml",
+      "latency_seconds": 5.126780986785889,
+      "input_tokens": 2744,
+      "output_tokens": 443,
+      "extracted_at": "2026-01-11T18:08:21.484790",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Methyldopa",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.2,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "African American ethnicity",
+            "supporting_quote": "African Americans appear to have a higher risk for liver injury from methyldopa than Caucasians or Hispanic individuals. The course may be more severe and outcome less favorable in Africans Americans as well."
+          }
+        ],
+        "safe_dose": {
+          "value": 500.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 12.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": 100.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.7,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.8,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Methyldopa.xml",
+      "latency_seconds": 7.328379154205322,
+      "input_tokens": 14448,
+      "output_tokens": 518,
+      "extracted_at": "2026-01-11T18:08:21.832986",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Nefazodone",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 3.333e-06,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 200.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 6.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.0,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.0,
+        "safe_dose": 0.7,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Nefazodone.xml",
+      "latency_seconds": 5.922055244445801,
+      "input_tokens": 9389,
+      "output_tokens": 467,
+      "extracted_at": "2026-01-11T18:08:23.027341",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Neuroxalin",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Neuroxalin.xml",
+      "latency_seconds": 3.4489667415618896,
+      "input_tokens": 1095,
+      "output_tokens": 347,
+      "extracted_at": "2026-01-11T18:08:23.968066",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Nicardipine",
+        "dili_likelihood_score": "E",
+        "injury_pattern": "idiosyncratic",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 60.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 4.0,
+          "max_value": null,
+          "typical_value": null,
+          "unit": "days"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.85,
+        "toxic_dose": null,
+        "onset_time": 0.7,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Nicardipine.xml",
+      "latency_seconds": 5.165493011474609,
+      "input_tokens": 4078,
+      "output_tokens": 433,
+      "extracted_at": "2026-01-11T18:08:26.192658",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Nifedipine",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 30.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 2.0,
+          "typical_value": 1.5,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.7,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Nifedipine.xml",
+      "latency_seconds": 5.506818056106567,
+      "input_tokens": 5964,
+      "output_tokens": 441,
+      "extracted_at": "2026-01-11T18:08:26.995340",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Nimesulide",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.15,
+        "fraction_patients_with_dili": 2e-05,
+        "risk_factors": [
+          {
+            "factor": "Duration of therapy",
+            "supporting_quote": "Liver injury may be less common when the duration of therapy is limited to 15 days; however, severe cases of nimesulide liver injury have been reported after courses of therapy as short as 3 to 5 days"
+          }
+        ],
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "twice daily for no more than 15 days"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 180.0,
+          "typical_value": 28.0,
+          "unit": "days"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": 0.7,
+        "risk_factors": 0.8,
+        "safe_dose": 0.9,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.7
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Nimesulide.xml",
+      "latency_seconds": 7.512917995452881,
+      "input_tokens": 14531,
+      "output_tokens": 536,
+      "extracted_at": "2026-01-11T18:08:29.349762",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Orphenadrine",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "twice daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Orphenadrine.xml",
+      "latency_seconds": 4.2455527782440186,
+      "input_tokens": 3068,
+      "output_tokens": 386,
+      "extracted_at": "2026-01-11T18:08:30.441630",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Nitrofurantoin",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 0.00067,
+        "risk_factors": [
+          {
+            "factor": "female sex",
+            "supporting_quote": "There is a female preponderance"
+          },
+          {
+            "factor": "age",
+            "supporting_quote": "the risk of injury appears to increase with age particularly the chronic forms"
+          },
+          {
+            "factor": "long-term use",
+            "supporting_quote": "The chronic form of nitrofurantoin hepatotoxicity is more common than the acute form and typically presents months to years after initiation of long term prophylactic therapy"
+          }
+        ],
+        "safe_dose": {
+          "value": 50.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 156.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": 1.7,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.9,
+        "safe_dose": 0.7,
+        "toxic_dose": null,
+        "onset_time": 0.8,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": 0.9,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Nitrofurantoin.xml",
+      "latency_seconds": 7.48773193359375,
+      "input_tokens": 16506,
+      "output_tokens": 548,
+      "extracted_at": "2026-01-11T18:08:30.518516",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Oxybutynin",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 10.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.3,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Oxybutynin.xml",
+      "latency_seconds": 4.799199104309082,
+      "input_tokens": 5343,
+      "output_tokens": 426,
+      "extracted_at": "2026-01-11T18:08:31.796797",
+      "errors": [],
+      "warnings": [
+        "Invalid onset_time: 1 validation error for OnsetTime\n  Value error, At least one of min_value, max_value, or typical_value must be provided [type=value_error, input_value={'min_value': None, 'max_...: None, 'unit': 'weeks'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error"
+      ]
+    },
+    {
+      "extraction": {
+        "drug_name": "Olanzapine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.3,
+        "fraction_patients_with_dili": 0.00083,
+        "risk_factors": [
+          {
+            "factor": "weight gain",
+            "supporting_quote": "Some instances of ALT elevations occurring on olanzapine therapy may be due to nonalcoholic fatty liver disease caused by weight gain that occurs in at least one-quarter of treated patients"
+          },
+          {
+            "factor": "long-term therapy",
+            "supporting_quote": "Liver test abnormalities have been reported to occur in 10% to 50% of patients on long term therapy with olanzapine"
+          }
+        ],
+        "safe_dose": {
+          "value": 5.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 4.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.7,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.8,
+        "safe_dose": 0.7,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Olanzapine.xml",
+      "latency_seconds": 8.182178258895874,
+      "input_tokens": 12267,
+      "output_tokens": 562,
+      "extracted_at": "2026-01-11T18:08:32.154153",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Paroxetine",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 20.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 52.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.85,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Paroxetine.xml",
+      "latency_seconds": 5.31779408454895,
+      "input_tokens": 10451,
+      "output_tokens": 441,
+      "extracted_at": "2026-01-11T18:08:34.671307",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Penbutolol",
+        "dili_likelihood_score": "E",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.02,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 20.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 4.0,
+          "max_value": 24.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.7,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.6,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Penbutolol.xml",
+      "latency_seconds": 5.1462907791137695,
+      "input_tokens": 2531,
+      "output_tokens": 444,
+      "extracted_at": "2026-01-11T18:08:35.591716",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Propantheline",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 7.5,
+          "unit": "mg",
+          "frequency": "three times daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Propantheline.xml",
+      "latency_seconds": 3.9591009616851807,
+      "input_tokens": 2236,
+      "output_tokens": 384,
+      "extracted_at": "2026-01-11T18:08:36.117013",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Pimozide",
+        "dili_likelihood_score": "E",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "CYP 2D6 inhibitors",
+            "supporting_quote": "levels can be seriously elevated in patients who concurrently receive CYP 2D6 inhibitors, particularly in persons who are poor metabolizers of CYP 2D6 substrates"
+          },
+          {
+            "factor": "Poor CYP 2D6 metabolizers",
+            "supporting_quote": "levels can be seriously elevated in patients who concurrently receive CYP 2D6 inhibitors, particularly in persons who are poor metabolizers of CYP 2D6 substrates"
+          }
+        ],
+        "safe_dose": {
+          "value": 10.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.7,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.85,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Pimozide.xml",
+      "latency_seconds": 6.517453908920288,
+      "input_tokens": 3724,
+      "output_tokens": 547,
+      "extracted_at": "2026-01-11T18:08:37.039515",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Pioglitazone",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.0026,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 15.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.8,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Pioglitazone.xml",
+      "latency_seconds": 5.646249294281006,
+      "input_tokens": 3006,
+      "output_tokens": 449,
+      "extracted_at": "2026-01-11T18:08:37.446892",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Pulmoxate",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Pulmoxate.xml",
+      "latency_seconds": 3.4872329235076904,
+      "input_tokens": 1095,
+      "output_tokens": 347,
+      "extracted_at": "2026-01-11T18:08:38.163082",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Renalyte",
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": null,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": null
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Renalyte.xml",
+      "latency_seconds": 3.3901917934417725,
+      "input_tokens": 1093,
+      "output_tokens": 346,
+      "extracted_at": "2026-01-11T18:08:38.986290",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Rosiglitazone",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.0025,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 4.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 12.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.85,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.85,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Rosiglitazone.xml",
+      "latency_seconds": 5.252334117889404,
+      "input_tokens": 3157,
+      "output_tokens": 455,
+      "extracted_at": "2026-01-11T18:08:41.373698",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Streptomycin",
+        "dili_likelihood_score": "E",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 15.0,
+          "unit": "mg/kg per day",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Streptomycin.xml",
+      "latency_seconds": 4.53814697265625,
+      "input_tokens": 5786,
+      "output_tokens": 396,
+      "extracted_at": "2026-01-11T18:08:42.705296",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Simvastatin",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.05,
+        "fraction_patients_with_dili": 1e-05,
+        "risk_factors": [
+          {
+            "factor": "higher doses (40 and 80 mg daily)",
+            "supporting_quote": "ALT elevations are clearly more frequent in patients taking higher doses of simvastatin (40 and 80 mg daily)"
+          },
+          {
+            "factor": "drug interactions with CYP 3A4 inhibitors",
+            "supporting_quote": "Use of simvastatin is contraindicated in medications that are strong inhibitors of cytochrome P450 activity (such as cyclosporine, ketoconazole, diltiazem, ciprofloxacin or amiodarone)"
+          }
+        ],
+        "safe_dose": {
+          "value": 20.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": {
+          "value": 40.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 156.0,
+          "typical_value": 13.0,
+          "unit": "weeks"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.9,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.8,
+        "onset_time": 0.9,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Simvastatin.xml",
+      "latency_seconds": 8.084575891494751,
+      "input_tokens": 16509,
+      "output_tokens": 604,
+      "extracted_at": "2026-01-11T18:08:45.128752",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Sunitinib",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.39,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "Multiple cycles of therapy",
+            "supporting_quote": "The time to onset was after several cycles of therapy"
+          },
+          {
+            "factor": "Hypotension, shock or ischemia",
+            "supporting_quote": "In some instances, the injury may have been due to hypotension, shock or ischemia rather than direct hepatotoxicity"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 3.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": 5.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": 3.0,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.95,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.85,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.8,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": 0.9,
+        "is_immune_mediated": 0.85,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Sunitinib.xml",
+      "latency_seconds": 7.096820116043091,
+      "input_tokens": 8480,
+      "output_tokens": 510,
+      "extracted_at": "2026-01-11T18:08:46.087370",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Tacrane",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.5,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "female sex",
+            "supporting_quote": "more common in women than men"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 8.0,
+          "typical_value": 7.0,
+          "unit": "weeks"
+        },
+        "peak_alt": 20.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.7,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Tacrane.xml",
+      "latency_seconds": 5.494724988937378,
+      "input_tokens": 7201,
+      "output_tokens": 444,
+      "extracted_at": "2026-01-11T18:08:46.872899",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Tacrine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.5,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "female sex",
+            "supporting_quote": "more common in women than men"
+          }
+        ],
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 8.0,
+          "typical_value": 7.0,
+          "unit": "weeks"
+        },
+        "peak_alt": 20.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.7,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Tacrine.xml",
+      "latency_seconds": 5.498408794403076,
+      "input_tokens": 7201,
+      "output_tokens": 444,
+      "extracted_at": "2026-01-11T18:08:48.208427",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Stavudine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.5,
+        "fraction_patients_with_dili": 0.09,
+        "risk_factors": [
+          {
+            "factor": "preexisting liver injury",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "female sex",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "older age",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "obesity",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "alcohol use",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "concurrent therapy with didanosine",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "concurrent therapy with ribavirin",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          },
+          {
+            "factor": "concurrent therapy with tenofovir",
+            "supporting_quote": "Preexisting liver injury, female sex, older age, obesity, alcohol use and concurrent therapy with didanosine, ribavirin and tenofovir appear to increase the risk of this syndrome in patients taking stavudine"
+          }
+        ],
+        "safe_dose": {
+          "value": 30.0,
+          "unit": "mg",
+          "frequency": "every 12 hours"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.8,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.9,
+        "safe_dose": 0.9,
+        "toxic_dose": 0.0,
+        "onset_time": 0.9,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Stavudine.xml",
+      "latency_seconds": 10.859267234802246,
+      "input_tokens": 15710,
+      "output_tokens": 987,
+      "extracted_at": "2026-01-11T18:08:48.310812",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Tamoxifen",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.5,
+        "fraction_patients_with_dili": 0.33,
+        "risk_factors": [
+          {
+            "factor": "higher body weight",
+            "supporting_quote": "the frequency of hepatic steatosis during tamoxifen therapy is higher in women with higher body weight and body mass index (BMI)"
+          },
+          {
+            "factor": "higher BMI",
+            "supporting_quote": "the frequency of hepatic steatosis during tamoxifen therapy is higher in women with higher body weight and body mass index (BMI)"
+          }
+        ],
+        "safe_dose": {
+          "value": 20.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": 6.0,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": 0.0,
+        "onset_time": 0.8,
+        "peak_alt": 0.0,
+        "peak_alp": 0.0,
+        "r_ratio": 0.0,
+        "bilirubin_peak": 0.0,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Tamoxifen.xml",
+      "latency_seconds": 6.610599994659424,
+      "input_tokens": 14977,
+      "output_tokens": 551,
+      "extracted_at": "2026-01-11T18:08:51.744186",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Theophylline",
+        "dili_likelihood_score": "E",
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "High doses",
+            "supporting_quote": "Liver injury may occur as a part of generalized toxicity from high doses of theophylline probably as a result of hepatic complications of hypotension or anoxia from seizures or cardiac arrhythmias caused by the drug"
+          }
+        ],
+        "safe_dose": {
+          "value": 300.0,
+          "unit": "mg",
+          "frequency": "three to four times daily"
+        },
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": null,
+        "fraction_patients_with_enzyme_elevation": 0.85,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.8,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": null,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.95
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Theophylline.xml",
+      "latency_seconds": 6.2274768352508545,
+      "input_tokens": 4402,
+      "output_tokens": 475,
+      "extracted_at": "2026-01-11T18:08:53.106315",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Tolcapone",
+        "dili_likelihood_score": "C",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.03,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "UDP-glucuronosyl transferase gene variants",
+            "supporting_quote": "Increased likelihood of hepatic injury due to tolcapone has been linked to variants of the gene that is responsible for glucuronidation, UDP-glucuronosyl transferase"
+          }
+        ],
+        "safe_dose": {
+          "value": 100.0,
+          "unit": "mg",
+          "frequency": "three times daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 5.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.8,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Tolcapone.xml",
+      "latency_seconds": 6.8415491580963135,
+      "input_tokens": 11336,
+      "output_tokens": 521,
+      "extracted_at": "2026-01-11T18:08:55.157524",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Terbinafine",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": 0.01,
+        "fraction_patients_with_dili": 1.7e-05,
+        "risk_factors": [
+          {
+            "factor": "HLA-A*33:01 polymorphism in European ancestry",
+            "supporting_quote": "most subjects of European ancestry with terbinafine hepatotoxicity are carriers of HLA-A* 33:01 (heterozygosity), an allele found in less than 1% of control populations"
+          },
+          {
+            "factor": "HLA-A*33:03 polymorphism in Asian subjects",
+            "supporting_quote": "The HLA-A* 33:03 allele which shares 99% sequence identity with 33:01 has been linked to terbinafine hepatotoxicity in a small number of Asian subjects"
+          },
+          {
+            "factor": "Continuing therapy after symptom onset",
+            "supporting_quote": "A severe outcome is more likely if terbinafine is continued after the appearance of symptoms and signs of liver injury"
+          }
+        ],
+        "safe_dose": {
+          "value": 250.0,
+          "unit": "mg",
+          "frequency": "once daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": null,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": 0.8,
+        "risk_factors": 0.9,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.8,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.9,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Terbinafine.xml",
+      "latency_seconds": 10.373563051223755,
+      "input_tokens": 12313,
+      "output_tokens": 673,
+      "extracted_at": "2026-01-11T18:08:56.465990",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Ticlopidine",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "cholestatic",
+        "fraction_patients_with_enzyme_elevation": 0.04,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "HLA haplotype A*33:03-B*44:03-Cw*14:03-DRB1*13:02-DQB1*1604 in Asian populations",
+            "supporting_quote": "cholestatic liver injury from ticlopidine has been linked to an extended HLA haplotype: A*33:03-B*44:03-Cw*14:03-DRB1*13:02-DQB1*1604 in Asian populations"
+          },
+          {
+            "factor": "HLA A*33:01 in European populations",
+            "supporting_quote": "cholestatic liver injury from ticlopidine has been linked to... A*33:01 [which is homologous to a*33:03] in European populations"
+          }
+        ],
+        "safe_dose": {
+          "value": 250.0,
+          "unit": "mg",
+          "frequency": "twice daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 24.0,
+          "typical_value": 6.0,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 0.95,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.95,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.9,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Ticlopidine.xml",
+      "latency_seconds": 8.269366979598999,
+      "input_tokens": 16682,
+      "output_tokens": 651,
+      "extracted_at": "2026-01-11T18:08:56.483467",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Tolmetin",
+        "dili_likelihood_score": "D",
+        "injury_pattern": "unclear",
+        "fraction_patients_with_enzyme_elevation": 0.05,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 1200.0,
+          "unit": "mg",
+          "frequency": "per day in divided doses"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 10.0,
+          "max_value": null,
+          "typical_value": null,
+          "unit": "days"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.3,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.4,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": null,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Tolmetin.xml",
+      "latency_seconds": 5.3523170948028564,
+      "input_tokens": 5588,
+      "output_tokens": 440,
+      "extracted_at": "2026-01-11T18:08:57.102188",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Troglitazone",
+        "dili_likelihood_score": "A",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.019,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 1.0,
+          "max_value": 6.0,
+          "typical_value": null,
+          "unit": "months"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "withdrawn"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": null,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 1.0
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Troglitazone.xml",
+      "latency_seconds": 4.730216026306152,
+      "input_tokens": 3262,
+      "output_tokens": 415,
+      "extracted_at": "2026-01-11T18:08:57.841262",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Verapamil",
+        "dili_likelihood_score": "B",
+        "injury_pattern": "mixed",
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": {
+          "value": 120.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 2.0,
+          "max_value": 8.0,
+          "typical_value": null,
+          "unit": "weeks"
+        },
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": true,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": null,
+        "fraction_patients_with_dili": null,
+        "risk_factors": null,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.9,
+        "peak_alt": null,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Verapamil.xml",
+      "latency_seconds": 5.004536867141724,
+      "input_tokens": 5899,
+      "output_tokens": 434,
+      "extracted_at": "2026-01-11T18:09:00.166532",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "extraction": {
+        "drug_name": "Zileuton",
+        "dili_likelihood_score": "D",
+        "injury_pattern": "hepatocellular",
+        "fraction_patients_with_enzyme_elevation": 0.019,
+        "fraction_patients_with_dili": null,
+        "risk_factors": [
+          {
+            "factor": "Active liver disease",
+            "supporting_quote": "its use is considered contraindicated in patients with active liver disease"
+          }
+        ],
+        "safe_dose": {
+          "value": 2400.0,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        "toxic_dose": null,
+        "onset_time": {
+          "min_value": 4.0,
+          "max_value": 8.0,
+          "typical_value": 6.0,
+          "unit": "weeks"
+        },
+        "peak_alt": 3.0,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": false,
+        "regulatory_status": "approved"
+      },
+      "confidence": {
+        "drug_name": 1.0,
+        "dili_likelihood_score": 1.0,
+        "injury_pattern": 0.9,
+        "fraction_patients_with_enzyme_elevation": 0.9,
+        "fraction_patients_with_dili": null,
+        "risk_factors": 0.9,
+        "safe_dose": 0.8,
+        "toxic_dose": null,
+        "onset_time": 0.8,
+        "peak_alt": 0.9,
+        "peak_alp": null,
+        "r_ratio": null,
+        "bilirubin_peak": null,
+        "is_immune_mediated": 0.8,
+        "regulatory_status": 0.9
+      },
+      "model_name": "claude-sonnet-4-20250514",
+      "model_provider": "anthropic",
+      "source_file": "livertox/Zileuton.xml",
+      "latency_seconds": 6.0987701416015625,
+      "input_tokens": 5365,
+      "output_tokens": 475,
+      "extracted_at": "2026-01-11T18:09:02.570292",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "total_drugs": 84,
+  "successful_extractions": 84,
+  "failed_extractions": 0,
+  "total_latency_seconds": 518.3021245002747,
+  "total_input_tokens": 698230,
+  "total_output_tokens": 40771,
+  "started_at": "2026-01-11T18:07:22.430836",
+  "completed_at": "2026-01-11T18:09:02.579141"
+}

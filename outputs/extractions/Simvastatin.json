@@ -1,0 +1,67 @@
+{
+  "extraction": {
+    "drug_name": "Simvastatin",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "mixed",
+    "fraction_patients_with_enzyme_elevation": 0.05,
+    "fraction_patients_with_dili": 1e-05,
+    "risk_factors": [
+      {
+        "factor": "higher doses (40 and 80 mg daily)",
+        "supporting_quote": "ALT elevations are clearly more frequent in patients taking higher doses of simvastatin (40 and 80 mg daily)"
+      },
+      {
+        "factor": "drug interactions with CYP 3A4 inhibitors",
+        "supporting_quote": "Use of simvastatin is contraindicated in medications that are strong inhibitors of cytochrome P450 activity (such as cyclosporine, ketoconazole, diltiazem, ciprofloxacin or amiodarone)"
+      }
+    ],
+    "safe_dose": {
+      "value": 20.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": {
+      "value": 40.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 156.0,
+      "typical_value": 13.0,
+      "unit": "weeks"
+    },
+    "peak_alt": 3.0,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": 0.9,
+    "risk_factors": 0.9,
+    "safe_dose": 0.8,
+    "toxic_dose": 0.8,
+    "onset_time": 0.9,
+    "peak_alt": 0.9,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Simvastatin.xml",
+  "latency_seconds": 8.084575891494751,
+  "input_tokens": 16509,
+  "output_tokens": 604,
+  "extracted_at": "2026-01-11T18:08:45.128752",
+  "errors": [],
+  "warnings": []
+}

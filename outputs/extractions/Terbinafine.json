@@ -1,0 +1,67 @@
+{
+  "extraction": {
+    "drug_name": "Terbinafine",
+    "dili_likelihood_score": "B",
+    "injury_pattern": "mixed",
+    "fraction_patients_with_enzyme_elevation": 0.01,
+    "fraction_patients_with_dili": 1.7e-05,
+    "risk_factors": [
+      {
+        "factor": "HLA-A*33:01 polymorphism in European ancestry",
+        "supporting_quote": "most subjects of European ancestry with terbinafine hepatotoxicity are carriers of HLA-A* 33:01 (heterozygosity), an allele found in less than 1% of control populations"
+      },
+      {
+        "factor": "HLA-A*33:03 polymorphism in Asian subjects",
+        "supporting_quote": "The HLA-A* 33:03 allele which shares 99% sequence identity with 33:01 has been linked to terbinafine hepatotoxicity in a small number of Asian subjects"
+      },
+      {
+        "factor": "Continuing therapy after symptom onset",
+        "supporting_quote": "A severe outcome is more likely if terbinafine is continued after the appearance of symptoms and signs of liver injury"
+      }
+    ],
+    "safe_dose": {
+      "value": 250.0,
+      "unit": "mg",
+      "frequency": "once daily"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": null,
+      "max_value": 6.0,
+      "typical_value": null,
+      "unit": "weeks"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": 0.8,
+    "risk_factors": 0.9,
+    "safe_dose": 0.9,
+    "toxic_dose": null,
+    "onset_time": 0.8,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.9,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Terbinafine.xml",
+  "latency_seconds": 10.373563051223755,
+  "input_tokens": 12313,
+  "output_tokens": 673,
+  "extracted_at": "2026-01-11T18:08:56.465990",
+  "errors": [],
+  "warnings": []
+}

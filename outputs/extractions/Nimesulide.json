@@ -1,0 +1,59 @@
+{
+  "extraction": {
+    "drug_name": "Nimesulide",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.15,
+    "fraction_patients_with_dili": 2e-05,
+    "risk_factors": [
+      {
+        "factor": "Duration of therapy",
+        "supporting_quote": "Liver injury may be less common when the duration of therapy is limited to 15 days; however, severe cases of nimesulide liver injury have been reported after courses of therapy as short as 3 to 5 days"
+      }
+    ],
+    "safe_dose": {
+      "value": 100.0,
+      "unit": "mg",
+      "frequency": "twice daily for no more than 15 days"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 180.0,
+      "typical_value": 28.0,
+      "unit": "days"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "withdrawn"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.8,
+    "fraction_patients_with_dili": 0.7,
+    "risk_factors": 0.8,
+    "safe_dose": 0.9,
+    "toxic_dose": 0.0,
+    "onset_time": 0.9,
+    "peak_alt": 0.0,
+    "peak_alp": 0.0,
+    "r_ratio": 0.0,
+    "bilirubin_peak": 0.0,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 0.7
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Nimesulide.xml",
+  "latency_seconds": 7.512917995452881,
+  "input_tokens": 14531,
+  "output_tokens": 536,
+  "extracted_at": "2026-01-11T18:08:29.349762",
+  "errors": [],
+  "warnings": []
+}

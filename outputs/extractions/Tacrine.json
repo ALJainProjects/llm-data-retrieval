@@ -1,0 +1,55 @@
+{
+  "extraction": {
+    "drug_name": "Tacrine",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.5,
+    "fraction_patients_with_dili": null,
+    "risk_factors": [
+      {
+        "factor": "female sex",
+        "supporting_quote": "more common in women than men"
+      }
+    ],
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 2.0,
+      "max_value": 8.0,
+      "typical_value": 7.0,
+      "unit": "weeks"
+    },
+    "peak_alt": 20.0,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "withdrawn"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": null,
+    "risk_factors": 0.8,
+    "safe_dose": null,
+    "toxic_dose": null,
+    "onset_time": 0.9,
+    "peak_alt": 0.9,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.7,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Tacrine.xml",
+  "latency_seconds": 5.498408794403076,
+  "input_tokens": 7201,
+  "output_tokens": 444,
+  "extracted_at": "2026-01-11T18:08:48.208427",
+  "errors": [],
+  "warnings": []
+}

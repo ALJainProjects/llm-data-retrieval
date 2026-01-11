@@ -1,0 +1,54 @@
+{
+  "extraction": {
+    "drug_name": "Nicardipine",
+    "dili_likelihood_score": "E",
+    "injury_pattern": "idiosyncratic",
+    "fraction_patients_with_enzyme_elevation": null,
+    "fraction_patients_with_dili": null,
+    "risk_factors": null,
+    "safe_dose": {
+      "value": 60.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 4.0,
+      "max_value": null,
+      "typical_value": null,
+      "unit": "days"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": null,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 0.95,
+    "injury_pattern": 0.8,
+    "fraction_patients_with_enzyme_elevation": null,
+    "fraction_patients_with_dili": null,
+    "risk_factors": null,
+    "safe_dose": 0.85,
+    "toxic_dose": null,
+    "onset_time": 0.7,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": null,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Nicardipine.xml",
+  "latency_seconds": 5.165493011474609,
+  "input_tokens": 4078,
+  "output_tokens": 433,
+  "extracted_at": "2026-01-11T18:08:26.192658",
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "drug_name": "Methotrexate",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.325,
+    "fraction_patients_with_dili": null,
+    "risk_factors": [
+      {
+        "factor": "excessive alcohol use",
+        "supporting_quote": "Patients who develop fibrosis on long term methotrexate therapy often have other risk factors for fatty liver disease, including excessive alcohol use"
+      },
+      {
+        "factor": "obesity",
+        "supporting_quote": "Patients who develop fibrosis on long term methotrexate therapy often have other risk factors for fatty liver disease, including excessive alcohol use, obesity, diabetes"
+      },
+      {
+        "factor": "diabetes",
+        "supporting_quote": "Patients who develop fibrosis on long term methotrexate therapy often have other risk factors for fatty liver disease, including excessive alcohol use, obesity, diabetes"
+      },
+      {
+        "factor": "high doses and daily dosing",
+        "supporting_quote": "Use of high doses and daily methotrexate dosing is particularly associated with development of hepatic fibrosis and rates of cirrhosis of greater than 20% after 5 to 10 years of treatment"
+      },
+      {
+        "factor": "concurrent hepatotoxic agents",
+        "supporting_quote": "concurrent administration of other potentially hepatotoxic agents"
+      }
+    ],
+    "safe_dose": {
+      "value": 15.0,
+      "unit": "mg",
+      "frequency": "weekly"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 12.0,
+      "max_value": 48.0,
+      "typical_value": null,
+      "unit": "hours"
+    },
+    "peak_alt": 20.0,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.8,
+    "fraction_patients_with_enzyme_elevation": 0.7,
+    "fraction_patients_with_dili": null,
+    "risk_factors": 0.9,
+    "safe_dose": 0.8,
+    "toxic_dose": null,
+    "onset_time": 0.9,
+    "peak_alt": 0.9,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Methotrexate.xml",
+  "latency_seconds": 9.149185180664062,
+  "input_tokens": 15418,
+  "output_tokens": 685,
+  "extracted_at": "2026-01-11T18:08:21.023484",
+  "errors": [],
+  "warnings": []
+}

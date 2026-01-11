@@ -1,0 +1,63 @@
+{
+  "extraction": {
+    "drug_name": "Diclofenac",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.15,
+    "fraction_patients_with_dili": 5e-05,
+    "risk_factors": [
+      {
+        "factor": "female gender",
+        "supporting_quote": "There seems to be greater susceptibility for diclofenac liver injury among women than men"
+      },
+      {
+        "factor": "chronic use",
+        "supporting_quote": "Elevated serum aminotransferase levels have been reported in up to 15% of patients taking oral diclofenac chronically"
+      }
+    ],
+    "safe_dose": {
+      "value": 50.0,
+      "unit": "mg",
+      "frequency": "three times daily"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 52.0,
+      "typical_value": 16.0,
+      "unit": "weeks"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": true,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": 0.8,
+    "risk_factors": 0.8,
+    "safe_dose": 0.8,
+    "toxic_dose": 0.0,
+    "onset_time": 0.9,
+    "peak_alt": 0.0,
+    "peak_alp": 0.0,
+    "r_ratio": 0.0,
+    "bilirubin_peak": 0.0,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Diclofenac.xml",
+  "latency_seconds": 7.351396799087524,
+  "input_tokens": 17205,
+  "output_tokens": 545,
+  "extracted_at": "2026-01-11T18:07:51.485846",
+  "errors": [],
+  "warnings": []
+}

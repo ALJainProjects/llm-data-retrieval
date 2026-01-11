@@ -1,0 +1,63 @@
+{
+  "extraction": {
+    "drug_name": "Olanzapine",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "mixed",
+    "fraction_patients_with_enzyme_elevation": 0.3,
+    "fraction_patients_with_dili": 0.00083,
+    "risk_factors": [
+      {
+        "factor": "weight gain",
+        "supporting_quote": "Some instances of ALT elevations occurring on olanzapine therapy may be due to nonalcoholic fatty liver disease caused by weight gain that occurs in at least one-quarter of treated patients"
+      },
+      {
+        "factor": "long-term therapy",
+        "supporting_quote": "Liver test abnormalities have been reported to occur in 10% to 50% of patients on long term therapy with olanzapine"
+      }
+    ],
+    "safe_dose": {
+      "value": 5.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 4.0,
+      "typical_value": null,
+      "unit": "weeks"
+    },
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.7,
+    "fraction_patients_with_dili": 0.9,
+    "risk_factors": 0.8,
+    "safe_dose": 0.7,
+    "toxic_dose": 0.0,
+    "onset_time": 0.9,
+    "peak_alt": 0.0,
+    "peak_alp": 0.0,
+    "r_ratio": 0.0,
+    "bilirubin_peak": 0.0,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Olanzapine.xml",
+  "latency_seconds": 8.182178258895874,
+  "input_tokens": 12267,
+  "output_tokens": 562,
+  "extracted_at": "2026-01-11T18:08:32.154153",
+  "errors": [],
+  "warnings": []
+}

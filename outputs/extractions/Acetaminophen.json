@@ -1,0 +1,79 @@
+{
+  "extraction": {
+    "drug_name": "Acetaminophen",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.39,
+    "fraction_patients_with_dili": null,
+    "risk_factors": [
+      {
+        "factor": "fasting",
+        "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+      },
+      {
+        "factor": "alcoholism",
+        "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+      },
+      {
+        "factor": "malnutrition",
+        "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+      },
+      {
+        "factor": "chronic liver disease",
+        "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+      },
+      {
+        "factor": "critical illness",
+        "supporting_quote": "usually occurs in patients who have been fasting, or are critically ill with a concurrent illness, alcoholism or malnutrition, or have preexisting chronic liver disease"
+      }
+    ],
+    "safe_dose": {
+      "value": 3.0,
+      "unit": "grams",
+      "frequency": "daily"
+    },
+    "toxic_dose": {
+      "value": 7.5,
+      "unit": "grams",
+      "frequency": "single dose"
+    },
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 3.0,
+      "typical_value": 2.0,
+      "unit": "days"
+    },
+    "peak_alt": 47.6,
+    "peak_alp": null,
+    "r_ratio": 100.0,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 0.95,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.85,
+    "fraction_patients_with_dili": null,
+    "risk_factors": 0.9,
+    "safe_dose": 0.8,
+    "toxic_dose": 0.85,
+    "onset_time": 0.85,
+    "peak_alt": 0.8,
+    "peak_alp": null,
+    "r_ratio": 0.8,
+    "bilirubin_peak": null,
+    "is_immune_mediated": 0.9,
+    "regulatory_status": 0.95
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Acetaminophen.xml",
+  "latency_seconds": 9.25862193107605,
+  "input_tokens": 15694,
+  "output_tokens": 735,
+  "extracted_at": "2026-01-11T18:07:01.973310",
+  "errors": [],
+  "warnings": []
+}

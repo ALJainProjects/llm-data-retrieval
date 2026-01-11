@@ -1,0 +1,67 @@
+{
+  "extraction": {
+    "drug_name": "Flutamide",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "hepatocellular",
+    "fraction_patients_with_enzyme_elevation": 0.62,
+    "fraction_patients_with_dili": 0.005,
+    "risk_factors": [
+      {
+        "factor": "dose",
+        "supporting_quote": "The injury may be partially dose related as long term use of lower doses of flutamide (62.5 and 125 mg/day) has not been associated with high rates of ALT elevations or clinically apparent liver injury"
+      },
+      {
+        "factor": "age",
+        "supporting_quote": "The mortality rate of flutamide hepatotoxicity is considerable, particularly in cases with a hepatocellular pattern of injury and in elderly men"
+      }
+    ],
+    "safe_dose": {
+      "value": 125.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": {
+      "value": 250.0,
+      "unit": "mg",
+      "frequency": "two to three times daily"
+    },
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": 10.0,
+      "typical_value": 3.0,
+      "unit": "months"
+    },
+    "peak_alt": 5.0,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.9,
+    "fraction_patients_with_enzyme_elevation": 0.9,
+    "fraction_patients_with_dili": 0.8,
+    "risk_factors": 0.9,
+    "safe_dose": 0.8,
+    "toxic_dose": 0.8,
+    "onset_time": 0.9,
+    "peak_alt": 0.8,
+    "peak_alp": 0.0,
+    "r_ratio": 0.0,
+    "bilirubin_peak": 0.0,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Flutamide.xml",
+  "latency_seconds": 8.72281289100647,
+  "input_tokens": 16997,
+  "output_tokens": 594,
+  "extracted_at": "2026-01-11T18:08:05.283788",
+  "errors": [],
+  "warnings": []
+}

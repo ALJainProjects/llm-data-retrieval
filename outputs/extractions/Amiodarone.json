@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "drug_name": "Amiodarone",
+    "dili_likelihood_score": "A",
+    "injury_pattern": "mixed",
+    "fraction_patients_with_enzyme_elevation": 0.325,
+    "fraction_patients_with_dili": 0.01,
+    "risk_factors": [
+      {
+        "factor": "higher doses",
+        "supporting_quote": "The liver injury occurs more frequently with higher doses and prolonged therapy"
+      },
+      {
+        "factor": "prolonged therapy",
+        "supporting_quote": "The liver injury occurs more frequently with higher doses and prolonged therapy"
+      },
+      {
+        "factor": "total cumulative dosage",
+        "supporting_quote": "total cumulative dosage may be important as amiodarone can accumulate and can persist in liver tissue"
+      },
+      {
+        "factor": "elderly or frail patients (IV)",
+        "supporting_quote": "particularly if given in high doses to elderly or frail patients"
+      },
+      {
+        "factor": "high IV doses",
+        "supporting_quote": "particularly if given in high doses to elderly or frail patients"
+      }
+    ],
+    "safe_dose": {
+      "value": 200.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": null,
+    "onset_time": {
+      "min_value": 1.0,
+      "max_value": null,
+      "typical_value": null,
+      "unit": "days"
+    },
+    "peak_alt": 100.0,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": false,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": 0.8,
+    "fraction_patients_with_enzyme_elevation": 0.7,
+    "fraction_patients_with_dili": 0.9,
+    "risk_factors": 0.9,
+    "safe_dose": 0.8,
+    "toxic_dose": 0.0,
+    "onset_time": 0.7,
+    "peak_alt": 0.8,
+    "peak_alp": 0.0,
+    "r_ratio": 0.0,
+    "bilirubin_peak": 0.0,
+    "is_immune_mediated": 0.8,
+    "regulatory_status": 1.0
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Amiodarone.xml",
+  "latency_seconds": 8.590569972991943,
+  "input_tokens": 16535,
+  "output_tokens": 618,
+  "extracted_at": "2026-01-11T18:07:01.305940",
+  "errors": [],
+  "warnings": []
+}

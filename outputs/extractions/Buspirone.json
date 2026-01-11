@@ -1,0 +1,49 @@
+{
+  "extraction": {
+    "drug_name": "Buspirone",
+    "dili_likelihood_score": "E",
+    "injury_pattern": null,
+    "fraction_patients_with_enzyme_elevation": null,
+    "fraction_patients_with_dili": null,
+    "risk_factors": null,
+    "safe_dose": {
+      "value": 15.0,
+      "unit": "mg",
+      "frequency": "daily"
+    },
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": null,
+    "regulatory_status": "approved"
+  },
+  "confidence": {
+    "drug_name": 1.0,
+    "dili_likelihood_score": 1.0,
+    "injury_pattern": null,
+    "fraction_patients_with_enzyme_elevation": null,
+    "fraction_patients_with_dili": null,
+    "risk_factors": null,
+    "safe_dose": 0.8,
+    "toxic_dose": null,
+    "onset_time": null,
+    "peak_alt": null,
+    "peak_alp": null,
+    "r_ratio": null,
+    "bilirubin_peak": null,
+    "is_immune_mediated": null,
+    "regulatory_status": 0.9
+  },
+  "model_name": "claude-sonnet-4-20250514",
+  "model_provider": "anthropic",
+  "source_file": "livertox/Buspirone.xml",
+  "latency_seconds": 4.207283973693848,
+  "input_tokens": 4237,
+  "output_tokens": 384,
+  "extracted_at": "2026-01-11T18:07:35.698983",
+  "errors": [],
+  "warnings": []
+}
